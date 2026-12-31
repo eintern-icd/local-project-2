@@ -3,13 +3,33 @@
   "name": "Local Project 2",
   "target": {
     "framework": "arduino",
-    "board": "esp32:esp32:esp32",
-    "options": {}
+    "board": "esp32:esp32:esp32s3",
+    "options": {
+      "CDCOnBoot": "cdc",
+      "CPUFreq": "240",
+      "DebugLevel": "none",
+      "DFUOnBoot": "default",
+      "EraseFlash": "none",
+      "EventsCore": "1",
+      "FlashMode": "qio",
+      "FlashSize": "16M",
+      "JTAGAdapter": "default",
+      "LoopCore": "1",
+      "MSCOnBoot": "default",
+      "PartitionScheme": "huge_app",
+      "PSRAM": "enabled",
+      "UploadMode": "default",
+      "UploadSpeed": "115200",
+      "USBMode": "hwcdc",
+      "ZigbeeMode": "default"
+    }
   },
-  "serial": null,
+  "serial": {
+    "baudRate": 115200
+  },
   "build": {
     "properties": []
   },
   "createdAt": "2026-12-31T05:17:57.089Z",
-  "updatedAt": "2026-12-31T05:17:57.089Z"
+  "updatedAt": "2026-12-31T06:53:15.962Z"
 }
